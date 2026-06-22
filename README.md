@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hi, I'm Edward C 👋
 
-## Getting Started
+Welcome to my portfolio website!
 
-First, run the development server:
+I am a final-year Integrated M.Tech Software Engineering student at VIT Vellore with a strong interest in Backend Development, Information Security, Cloud Computing, and Scalable Software Systems.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Throughout my academic journey, I have worked on projects involving web development, cloud technologies, API design, security-focused applications, and intelligent software solutions. I enjoy solving real-world problems through technology and continuously improving my technical and problem-solving skills.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What You'll Find Here
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* My educational background and achievements
+* Technical skills and tools I work with
+* Academic and personal projects
+* Patent publications and research work
+* Certifications and accomplishments
+* Resume and contact information
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technical Interests
 
-## Learn More
+* Backend Development
+* Java Programming
+* REST API Development
+* Database Management Systems
+* Cloud Computing
+* Information Security
+* Software Engineering
+* System Design
 
-To learn more about Next.js, take a look at the following resources:
+## Education
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Integrated M.Tech Software Engineering**
+Vellore Institute of Technology (VIT), Vellore
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Career Objective
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+I am actively seeking opportunities where I can contribute to impactful software products, learn from experienced professionals, and grow as a Software Engineer while building scalable and reliable systems.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Connect With Me
+
+Feel free to explore my portfolio and reach out if you'd like to discuss technology, projects, internships, or full-time opportunities.
+
+Thank you for visiting!
