@@ -187,8 +187,9 @@ body::before {
 /* ── Section headings (catch-all safety net) ─────────────── */
 [data-theme="light"] h2 { color: #0f172a; }
 [data-theme="light"] h3 { color: #0f172a; }
-[data-theme="light"] h4 { color: #0f172a; }
-
+[data-theme="light"] h4 { color: #0f172a; }/* ── Profile photo ring bg (light mode) ──────────────────── */
+[data-theme="light"] .bg-\[\#0a0a0a\] { background-color: #ffffff !important; }
+[data-theme="light"] .border-\[\#0a0a0a\] { border-color: #f8fafc !important; }
 
 
 

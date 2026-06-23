@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
 import Experience from "@/components/Experience";
@@ -19,6 +20,27 @@ export default function Home() {
       <section className="min-h-screen text-white flex items-center justify-center px-6">
 
         <div className="text-center max-w-4xl">
+
+          {/* ── Profile Photo ───────────────────────────────── */}
+          <div className="flex justify-center mb-6">
+            <div className="relative">
+              {/* Gradient ring */}
+              <div className="w-36 h-36 rounded-full p-[3px] bg-gradient-to-br from-cyan-500 via-indigo-500 to-violet-500 shadow-[0_0_40px_rgba(6,182,212,0.3)]">
+                <div className="w-full h-full rounded-full overflow-hidden bg-[#0a0a0a]">
+                  <Image
+                    src="/images/edward-photo.png"
+                    alt="Edward C — Software Engineer"
+                    width={144}
+                    height={144}
+                    className="object-cover w-full h-full"
+                    priority
+                  />
+                </div>
+              </div>
+              {/* Available status dot */}
+              <span className="absolute bottom-1 right-1 w-4 h-4 bg-emerald-500 rounded-full border-2 border-[#0a0a0a] shadow-[0_0_8px_rgba(16,185,129,0.8)]" title="Open to opportunities" />
+            </div>
+          </div>
 
           <p className="text-gray-400 mb-4 text-lg tracking-wide">
             Hello, I&apos;m
