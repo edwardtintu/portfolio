@@ -43,10 +43,7 @@ export default function About() {
               <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">Focus</h4>
               <p className="text-gray-200 font-medium">Backend &amp; Cloud Systems</p>
             </div>
-            <div>
-              <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">CGPA</h4>
-              <p className="text-gray-200 font-medium">8.56 / 10</p>
-            </div>
+            
             <div>
               <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">Status</h4>
               <p className="text-cyan-400 font-medium">Open to Opportunities</p>
