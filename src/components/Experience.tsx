@@ -23,7 +23,8 @@ export default function Experience() {
                 </span>
               </div>
               <p className="text-gray-300 font-medium">Integrated M.Tech Software Engineering</p>
-              <p className="text-gray-400 mt-1">CGPA: 8.56 / 10</p>
+
+
             </div>
 
             {/* 12th */}
