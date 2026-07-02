@@ -21,7 +21,7 @@ export default function About() {
 
           <p className="text-gray-400 leading-relaxed text-lg">
             As a published{' '}
-            <span className="text-violet-400 font-medium">Indian patent holder</span>, I specialize in
+            <span className="text-violet-400 font-medium">2× Indian patent holder</span>, I specialize in
             building secure, high-throughput backend services, designing robust REST APIs, and applying
             cybersecurity practices. I focus on scalable architectures with modern stacks including
             Python, FastAPI and AWS.
